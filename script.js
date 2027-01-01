@@ -1,6 +1,6 @@
 // If your site is at USERNAME.github.io this is detected automatically.
 // Otherwise (Netlify, local file, etc.) type your GitHub username between the quotes.
-const GITHUB_USERNAME = "Gayatri8806";
+const GITHUB_USERNAME = "";
 
 const host = location.hostname;
 const username = GITHUB_USERNAME || (host.endsWith(".github.io") ? host.split(".")[0] : "");

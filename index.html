@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gayatri Naiknware | Portfolio</title>
+  <meta name="description" content="Computer Engineering student in Pune. Full Stack Java, Python and Machine Learning.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="#home">GN</a>
+    <button id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <button id="themeBtn" aria-label="Switch light or dark theme">◐</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <p>Hello, I am</p>
+      <h1>Gayatri Naiknware</h1>
+      <h2><span id="typed">Full Stack Java Developer</span></h2>
+      <p class="lead">Computer Engineering student (class of 2027) who likes building practical software through web development and AI projects.</p>
+      <div class="buttons">
+        <a class="btn" href="#projects">View my projects</a>
+        <a class="btn outline" href="#contact">Contact me</a>
+        <a class="btn outline" id="resumeBtn" href="resume.pdf" download hidden>Download resume</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h3>About me</h3>
+      <p>I am studying B.E. Computer Engineering at KJ College of Engineering and Management Research, Pune, with an SGPA of 9.14/10. I work with Full Stack Java, Python, Machine Learning and databases.</p>
+    </section>
+
+    <section id="skills">
+      <h3>Skills</h3>
+      <div class="grid">
+        <article class="card"><h4>Languages</h4><ul class="tags"><li>C</li><li>C++</li><li>Java</li><li>Python</li><li>JavaScript</li></ul></article>
+        <article class="card"><h4>Frontend</h4><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>XML</li><li>React.js</li><li>Bootstrap</li><li>Tailwind CSS</li></ul></article>
+        <article class="card"><h4>Backend</h4><ul class="tags"><li>Core Java</li><li>JDBC</li><li>Servlets</li><li>JSP</li><li>Spring Boot</li><li>Hibernate</li></ul></article>
+        <article class="card"><h4>Databases</h4><ul class="tags"><li>MySQL</li><li>MongoDB</li></ul></article>
+        <article class="card"><h4>Tools</h4><ul class="tags"><li>VS Code</li><li>Jupyter Notebook</li><li>Google Colab</li><li>Git</li><li>GitHub</li></ul></article>
+        <article class="card"><h4>Professional</h4><ul class="tags"><li>Problem Solving</li><li>Teamwork</li><li>Time Management</li><li>Team Coordination</li></ul></article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h3>Featured projects</h3>
+      <div class="grid">
+        <article class="card">
+          <h4>Career Guidance Management System</h4>
+          <p>Full-stack web app that assesses students' interests, guides them toward suitable careers and manages student records.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Java</li><li>JDBC</li><li>MySQL</li></ul>
+        </article>
+        <article class="card">
+          <h4>Green Building and Sustainability Using AI</h4>
+          <p>AI solution that analyzes data and gives insights for sustainable building practices, using classical and baseline ML models.</p>
+          <ul class="tags"><li>Python</li><li>Machine Learning</li><li>AI</li></ul>
+        </article>
+        <article class="card">
+          <h4>Plagiarism Detection System</h4>
+          <p>Document similarity checker supporting 7 file categories: PDF, images, text, XML, HTML, Word and Excel.</p>
+          <ul class="tags"><li>Python</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+        </article>
+      </div>
+
+      <h3 class="sub">Latest from my GitHub</h3>
+      <div id="filters" class="filters"></div>
+      <p id="status" role="status">Loading repositories…</p>
+      <div id="repos" class="grid"></div>
+    </section>
+
+    <section id="experience">
+      <h3>Experience</h3>
+      <ol class="timeline">
+        <li><time>4 – 19 January 2026</time><h4>Green Skills &amp; AI Intern, Edu-Net Foundation</h4>
+          <p>160-hour program covering Green Skills, Python, AI, Machine Learning, Deep Learning, Generative AI, LLMs and AI ethics, with a 40-hour capstone component and employability training.</p></li>
+        <li><time>2025 – 2026</time><h4>Summer &amp; Winter School Program, Persistent Systems</h4>
+          <p>Technical workshops and interactive sessions on software development and emerging technologies.</p></li>
+        <li><time>April 2025</time><h4>Semicolon 24-Hour Generative AI Hackathon, Persistent Systems</h4>
+          <p>Worked in a team to brainstorm and rapidly build an AI-based prototype.</p></li>
+      </ol>
+    </section>
+
+    <section id="education">
+      <h3>Education</h3>
+      <div class="grid">
+        <article class="card"><h4>B.E. Computer Engineering</h4><p>KJ College of Engineering and Management Research, Pune<br>Expected 2027 · SGPA 9.14/10</p></article>
+        <article class="card"><h4>HSC</h4><p>Maharashtra State Board<br>2023 · 69%</p></article>
+        <article class="card"><h4>SSC</h4><p>Maharashtra State Board<br>2021 · 92.40%</p></article>
+      </div>
+      <h3 class="sub">Achievements &amp; certifications</h3>
+      <ul>
+        <li>Agentic AI Workshop, Don Bosco Technical Institute</li>
+        <li>Green Skills and AI Program, Edunet Foundation</li>
+        <li>Presented technical knowledge at the 2nd International Conference on Innovation Trends in Engineering and Technology</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h3>Get in touch</h3>
+      <p>I am open to internships and entry-level opportunities.</p>
+      <div class="buttons">
+        <a class="btn" href="mailto:gayatrinaiknware@gmail.com">Email me</a>
+        <a class="btn outline" href="https://www.linkedin.com/in/gayatri-naiknware" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn outline" id="githubBtn" target="_blank" rel="noopener" hidden>GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Gayatri Naiknware</footer>
+  <script src="script.js"></script>
+</body>
+</html>
